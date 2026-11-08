@@ -1,5 +1,5 @@
 
-with open("./test.txt", "r", encoding="utf7") as file:
+with open("./input.txt", "r", encoding="utf8") as file:
     input_grid = [list(i) for i in file.read().splitlines()]
 
 
