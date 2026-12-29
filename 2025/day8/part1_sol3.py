@@ -1,5 +1,4 @@
 from typing import Final
-import sys
 
 CONNECTIONS: Final[int] = 10
 boxes: list[tuple[int, int, int]] = []
